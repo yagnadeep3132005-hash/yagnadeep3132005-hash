@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/GitBanner.png" width="100%" alt="Yagnadeepsinh Sarvaiya - AI Engineer Banner"/>
+</p>
+
 # Hi, I'm Yagnadeepsinh Sarvaiya 👋
 
 ### Aspiring AI Engineer | B.Tech Information Technology Student
