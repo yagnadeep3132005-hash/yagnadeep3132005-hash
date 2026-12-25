@@ -67,6 +67,7 @@ Git · GitHub · Jupyter Notebook · Streamlit · MySQL · VS Code
 
 ## 🤝 Connect With Me
 
+- 💼 LinkedIn: [Yagnadeepsinh Sarvaiya](https://www.linkedin.com/in/yagnadeepsinh-sarvaiya-77850b28b/)
 - 📧 Email: [yagnadeep3132005@gmail.com](mailto:yagnadeep3132005@gmail.com)
 - 💻 GitHub: [@yagnadeep3132005-hash](https://github.com/yagnadeep3132005-hash)
 
